@@ -1,16 +1,16 @@
 module github.com/projectdiscovery/public-bugbounty-programs
 
-go 1.27.0
+go 1.27.3
 
 require (
 	github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2
 	github.com/bytedance/sonic v1.15.0
 	github.com/pkg/errors v0.9.1
-	github.com/projectdiscovery/goflags v0.2.1
-	github.com/projectdiscovery/gologger v1.1.76
+	github.com/projectdiscovery/goflags v0.2.3
+	github.com/projectdiscovery/gologger v1.1.77
 	github.com/projectdiscovery/httpx v1.12.0
-	github.com/projectdiscovery/retryabledns v1.0.119
-	github.com/projectdiscovery/utils v0.11.13
+	github.com/projectdiscovery/retryabledns v1.0.121
+	github.com/projectdiscovery/utils v0.11.16
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/net v0.62.0
 	gopkg.in/yaml.v3 v3.0.1
@@ -35,7 +35,7 @@ require (
 	github.com/charmbracelet/lipgloss v0.13.0 // indirect
 	github.com/charmbracelet/x/ansi v0.3.2 // indirect
 	github.com/cheggaaa/pb/v3 v3.1.6 // indirect
-	github.com/cloudflare/cfssl v1.6.5 // indirect
+	github.com/cloudflare/cfssl v1.7.1 // indirect
 	github.com/cloudwego/base64x v0.1.6 // indirect
 	github.com/cnf/structhash v0.0.0-20250313080605-df4c6cc74a9a // indirect
 	github.com/corona10/goimagehash v1.1.0 // indirect
@@ -56,7 +56,7 @@ require (
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/gocarina/gocsv v0.0.0-20240520201108-78e41c74b4b1 // indirect
 	github.com/golang/snappy v0.0.4 // indirect
-	github.com/google/certificate-transparency-go v1.3.3 // indirect
+	github.com/google/certificate-transparency-go v1.4.0 // indirect
 	github.com/google/go-github/v92 v92.0.0 // indirect
 	github.com/google/go-querystring v1.2.0 // indirect
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510 // indirect
@@ -92,27 +92,27 @@ require (
 	github.com/power-devops/perfstat v0.0.0-20240221224432-82ca36839d55 // indirect
 	github.com/projectdiscovery/asnmap v1.2.0 // indirect
 	github.com/projectdiscovery/awesome-search-queries v0.0.0-20260104120501-961ef30f7193 // indirect
-	github.com/projectdiscovery/blackrock v0.0.2 // indirect
+	github.com/projectdiscovery/blackrock v0.0.4 // indirect
 	github.com/projectdiscovery/cdncheck v1.4.0 // indirect
-	github.com/projectdiscovery/clistats v0.1.10 // indirect
-	github.com/projectdiscovery/dsl v0.9.3 // indirect
-	github.com/projectdiscovery/fastdialer v0.6.2 // indirect
-	github.com/projectdiscovery/fdmax v0.0.6 // indirect
+	github.com/projectdiscovery/clistats v0.1.11 // indirect
+	github.com/projectdiscovery/dsl v0.9.5 // indirect
+	github.com/projectdiscovery/fastdialer v0.6.3 // indirect
+	github.com/projectdiscovery/fdmax v0.0.8 // indirect
 	github.com/projectdiscovery/freeport v0.0.8 // indirect
-	github.com/projectdiscovery/goconfig v0.0.1 // indirect
+	github.com/projectdiscovery/goconfig v0.0.2 // indirect
 	github.com/projectdiscovery/gostruct v0.0.2 // indirect
 	github.com/projectdiscovery/govaluate v0.0.0-20260504230327-80320480bb6e // indirect
-	github.com/projectdiscovery/hmap v0.0.105 // indirect
+	github.com/projectdiscovery/hmap v0.0.106 // indirect
 	github.com/projectdiscovery/jarm-go v0.0.0-20260910160638-430e2bae86f6 // indirect
 	github.com/projectdiscovery/machineid v0.0.0-20250715113114-c77eb3567582 // indirect
 	github.com/projectdiscovery/mapcidr v1.1.97 // indirect
-	github.com/projectdiscovery/networkpolicy v0.1.58 // indirect
-	github.com/projectdiscovery/ratelimit v0.0.95 // indirect
-	github.com/projectdiscovery/rawhttp v0.3.1 // indirect
-	github.com/projectdiscovery/retryablehttp-go v1.3.34 // indirect
-	github.com/projectdiscovery/tlsx v1.4.3-0.20261020052910-acb80c2c7c75 // indirect
+	github.com/projectdiscovery/networkpolicy v0.1.60 // indirect
+	github.com/projectdiscovery/ratelimit v0.1.1 // indirect
+	github.com/projectdiscovery/rawhttp v0.3.3 // indirect
+	github.com/projectdiscovery/retryablehttp-go v1.3.35 // indirect
+	github.com/projectdiscovery/tlsx v1.5.0 // indirect
 	github.com/projectdiscovery/useragent v0.0.110 // indirect
-	github.com/projectdiscovery/wappalyzergo v0.3.8 // indirect
+	github.com/projectdiscovery/wappalyzergo v0.3.10 // indirect
 	github.com/refraction-networking/utls v1.8.2 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/rs/xid v1.6.0 // indirect
@@ -154,9 +154,9 @@ require (
 	golang.org/x/exp v0.0.0-20260112195511-716be5621a96 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
 	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/term v0.47.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
-	gopkg.in/ini.v1 v1.67.0 // indirect
+	gopkg.in/ini.v1 v1.68.0 // indirect
 )
