@@ -448,6 +448,8 @@ programs:
     domains:
       - atlassian.net
       - atlassian.com
+      - loom.com
+      - atlastunnel.com
   - name: Aurora
     url: https://hackenproof.com/aurora
     bounty: true
@@ -1016,8 +1018,7 @@ programs:
     bounty: true
     domains:
       - cloudflare.com
-      - cloudflareworkers.com
-      - cloudflareaccess.com
+      - cloudflarepartners.com
   - name: Cloudinary
     url: https://bugcrowd.com/cloudinary
     bounty: true
@@ -1432,13 +1433,15 @@ programs:
     domains:
       - db.com
   - name: Deutsche Telekom
-    url: https://www.telekom.com/en/corporate-responsibility/data-protection-data-security/security/details/closing-security-gaps-360054
+    url: https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty
     bounty: true
     domains:
       - telekom.de
       - telekom.net
       - telekom.com
       - t-systems.com
+      - open-telekom-cloud.com
+      - otc-service.com
   - name: Dex-Trade
     url: https://hackenproof.com/dex-trade/dex-trade
     bounty: true
@@ -1527,7 +1530,7 @@ programs:
       - dpgmedia.be
       - dpgmedia.nl
   - name: DropBox
-    url: https://bugcrowd.com/dropbox
+    url: https://app.intigriti.com/programs/dropbox/dropbox/detail
     bounty: true
     domains:
       - dropbox.com
@@ -4136,6 +4139,7 @@ programs:
     bounty: true
     domains:
       - kraken.com
+      - inkonchain.com
       - cryptowat.ch
       - cryptofacilities.com
       - cfbenchmarks.com
@@ -5884,8 +5888,6 @@ programs:
     url: https://hackerone.com/slack
     bounty: true
     domains:
-      - slackb.com
-      - slack.com
       - quip.com
   - name: SmarDex
     url: https://hackenproof.com/smardex/smardex-smart-contracts
@@ -6334,6 +6336,8 @@ programs:
     bounty: true
     swag: false
     domains:
+      - telenorinpli.se
+      - inpli.se
       - telenor.se
       - bredbandsbolaget.se
       - europolitan.se
@@ -6809,6 +6813,7 @@ programs:
     domains:
       - ubnt.com
       - ui.com
+      - uisp.com
   - name: Udemy
     url: https://hackerone.com/udemy
     bounty: true
@@ -7359,7 +7364,8 @@ programs:
     bounty: true
     domains:
       - zerodha.com
-      - kite.trade
+      - zerodha.net
+      - zerodhacapital.com
   - name: ZetaChain
     url: https://hackenproof.com/zetachain
     bounty: true
