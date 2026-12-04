@@ -254,6 +254,11 @@ programs:
     bounty: true
     domains:
       - allegrosandbox.pl
+  - name: AllSwap
+    url: https://allswap.io/disclosure
+    bounty: false
+    domains:
+      - allswap.io
   - name: Alohi
     url: https://hackerone.com/alohi
     bounty: false
