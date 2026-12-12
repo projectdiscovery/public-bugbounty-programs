@@ -1,25 +1,26 @@
 package main
 
 import (
-	"encoding/json"
 	"fmt"
 	"net"
 	"os"
+
+	"gopkg.in/yaml.v3"
 )
 
 type Program struct {
-	Name    string   `json:"name"`
-	URL     string   `json:"url"`
-	Bounty  bool     `json:"bounty"`
-	Domains []string `json:"domains"`
-	Network []string `json:"network"`
+	Name    string   `yaml:"name"`
+	URL     string   `yaml:"url"`
+	Bounty  bool     `yaml:"bounty"`
+	Domains []string `yaml:"domains"`
+	Network []string `yaml:"network"`
 }
 type Root struct {
-	Programs []Program `json:"programs"`
+	Programs []Program `yaml:"programs"`
 }
 
 func main() {
-	f, err := os.Open("chaos-bugbounty-list.json")
+	f, err := os.Open("src/data.yaml")
 	if err != nil {
 		fmt.Println(err)
 		os.Exit(1)
@@ -29,8 +30,8 @@ func main() {
 	}()
 
 	var r Root
-	if err := json.NewDecoder(f).Decode(&r); err != nil {
-		fmt.Printf("json decode error: %v\n", err)
+	if err := yaml.NewDecoder(f).Decode(&r); err != nil {
+		fmt.Printf("yaml decode error: %v\n", err)
 		os.Exit(1)
 	}
 
