@@ -1018,6 +1018,7 @@ programs:
     bounty: true
     domains:
       - cloudflare.com
+      - cloudflareworkers.com
       - cloudflarepartners.com
   - name: Cloudinary
     url: https://bugcrowd.com/cloudinary
