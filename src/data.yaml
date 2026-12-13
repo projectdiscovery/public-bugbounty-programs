@@ -5889,6 +5889,8 @@ programs:
     url: https://hackerone.com/slack
     bounty: true
     domains:
+      - slackb.com
+      - slack.com
       - quip.com
   - name: SmarDex
     url: https://hackenproof.com/smardex/smardex-smart-contracts
