@@ -23,6 +23,7 @@ Each program entry includes:
 - `url` (`http`/`https` URL)
 - `bounty` (boolean)
 - `domains` (array of root/apex domains)
+- `network` (optional array of IPv4/IPv6 addresses or CIDR ranges in scope)
 
 Example entry in [`src/data.yaml`](src/data.yaml):
 
@@ -33,6 +34,10 @@ Example entry in [`src/data.yaml`](src/data.yaml):
   domains:
     - example.com
     - example.org
+  network:
+    - 66.232.20.1
+    - 66.232.20.0/23
+    - 2001:db8::/32
 ```
 
 Data is generated in JSON format and can be found in [`dist/data.json`](dist/data.json).
