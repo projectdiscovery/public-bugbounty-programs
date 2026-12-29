@@ -6992,6 +6992,11 @@ programs:
       - veeam.com
       - kasten.io
       - veeamgov.com
+  - name: VeerSwap
+    url: https://veerswap.com/security
+    bounty: false
+    domains:
+      - veerswap.com
   - name: Vercel
     url: https://hackerone.com/vercel
     bounty: false
