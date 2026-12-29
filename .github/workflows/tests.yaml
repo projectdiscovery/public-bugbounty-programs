@@ -8,6 +8,8 @@ on:
       - "src/data.yaml"
       - "src/data.schema.json"
       - "dist/data.json"
+      - "cmd/network-validate/**"
+      - "internal/data/**"
   workflow_dispatch: {}
 
 permissions:
@@ -127,8 +129,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Setup Go
-        uses: projectdiscovery/actions/setup/go@v1  # keep consistent with your other jobs
-        # (Alternatively: actions/setup-go@v5 with go-version: '1.22.x')
+        uses: projectdiscovery/actions/setup/go@v1
 
       - name: Build network validator
         run: go build ./cmd/network-validate
@@ -136,6 +137,5 @@ jobs:
       - name: Validate network entries
         run: ./network-validate
 
-      # Optional: run unit tests if you added network_validate_test.go
       - name: Run validator unit tests
         run: go test ./cmd/network-validate -v

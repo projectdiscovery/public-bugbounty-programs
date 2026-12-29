@@ -35,8 +35,8 @@ Example entry in [`src/data.yaml`](src/data.yaml):
     - example.com
     - example.org
   network:
-    - 66.232.20.1
-    - 66.232.20.0/23
+    - 192.0.2.1
+    - 198.51.100.0/24
     - 2001:db8::/32
 ```
 
