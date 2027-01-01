@@ -80,7 +80,9 @@ func loadExcludeList(path string) {
 		log.Printf("Could not read %s: %s\n", path, err)
 		return
 	}
-	defer f.Close()
+	defer func() {
+		_ = f.Close()
+	}()
 
 	scanner := bufio.NewScanner(f)
 	for scanner.Scan() {
@@ -310,7 +312,9 @@ func writeBBPrograms(path string, programs []data.Program) error {
 	if err != nil {
 		return errors.Wrap(err, "could not create new bbp file")
 	}
-	defer newFile.Close()
+	defer func() {
+		_ = newFile.Close()
+	}()
 
 	chaosData := data.Data{
 		Programs: programs,
@@ -367,7 +371,9 @@ func readBBPrograms(path string) (map[string]data.Program, error) {
 	if err != nil {
 		return nil, errors.Wrap(err, "could not read chaos list")
 	}
-	defer file.Close()
+	defer func() {
+		_ = file.Close()
+	}()
 
 	var list data.Data
 	if err := yaml.NewDecoder(file).Decode(&list); err != nil {

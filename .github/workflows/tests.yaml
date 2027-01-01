@@ -8,6 +8,8 @@ on:
       - "src/data.yaml"
       - "src/data.schema.json"
       - "dist/data.json"
+      - "cmd/network-validate/**"
+      - "internal/data/**"
   workflow_dispatch: {}
 
 permissions:
@@ -117,3 +119,23 @@ jobs:
       - name: Fail when validate check fails
         if: steps.validate_check.outputs.exit_code != '0'
         run: exit 1
+
+  network-scope:
+    name: Validate network (IP/CIDR)
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: projectdiscovery/actions/setup/go@v1
+
+      - name: Build network validator
+        run: go build ./cmd/network-validate
+
+      - name: Validate network entries
+        run: ./network-validate
+
+      - name: Run validator unit tests
+        run: go test ./cmd/network-validate -v

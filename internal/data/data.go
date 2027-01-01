@@ -6,6 +6,7 @@ type Program struct {
 	Bounty  bool     `json:"bounty"`
 	Domains []string `json:"domains"`
 	Swag    bool     `json:"swag,omitempty"`
+	Network []string `json:"network,omitempty" yaml:"network,omitempty"`
 }
 
 type Data struct {
