@@ -7433,9 +7433,3 @@ programs:
       - 1win.com
       - 1w.run
       - 1w.cash
-
-  - name: PD Marker 3d909a73
-    url: https://projectdiscovery.io/
-    bounty: true
-    domains:
-      - marker-3d909a73.projectdiscovery.io
