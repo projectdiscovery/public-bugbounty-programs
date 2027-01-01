@@ -7,12 +7,12 @@ require (
 	github.com/bytedance/sonic v1.15.0
 	github.com/pkg/errors v0.9.1
 	github.com/projectdiscovery/goflags v0.2.5
-	github.com/projectdiscovery/gologger v1.1.80
+	github.com/projectdiscovery/gologger v1.1.81
 	github.com/projectdiscovery/httpx v1.13.1
 	github.com/projectdiscovery/retryabledns v1.1.1
-	github.com/projectdiscovery/utils v0.12.1
+	github.com/projectdiscovery/utils v0.12.2
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.65.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
@@ -40,6 +40,7 @@ require (
 	github.com/charmbracelet/x/ansi v0.3.2 // indirect
 	github.com/cheggaaa/pb/v3 v3.1.6 // indirect
 	github.com/cloudflare/cfssl v1.7.1 // indirect
+	github.com/cloudflare/circl v1.6.4 // indirect
 	github.com/cloudwego/base64x v0.1.6 // indirect
 	github.com/cnf/structhash v0.0.0-20250313080605-df4c6cc74a9a // indirect
 	github.com/corona10/goimagehash v1.1.0 // indirect
@@ -52,7 +53,7 @@ require (
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/ebitengine/purego v0.10.0 // indirect
 	github.com/fatih/color v1.18.0 // indirect
-	github.com/gaissmai/bart v0.30.0 // indirect
+	github.com/gaissmai/bart v0.31.2 // indirect
 	github.com/go-faker/faker/v4 v4.12.0 // indirect
 	github.com/go-logr/logr v1.4.3 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
@@ -101,27 +102,27 @@ require (
 	github.com/projectdiscovery/awesome-search-queries v0.0.0-20260104120501-961ef30f7193 // indirect
 	github.com/projectdiscovery/blackrock v0.0.4 // indirect
 	github.com/projectdiscovery/cdncheck v1.4.0 // indirect
-	github.com/projectdiscovery/clistats v0.1.13 // indirect
+	github.com/projectdiscovery/clistats v0.1.14 // indirect
 	github.com/projectdiscovery/dsl v0.10.0 // indirect
-	github.com/projectdiscovery/fastdialer v0.6.7 // indirect
+	github.com/projectdiscovery/fastdialer v0.6.8 // indirect
 	github.com/projectdiscovery/fdmax v0.0.9 // indirect
 	github.com/projectdiscovery/freeport v0.0.8 // indirect
 	github.com/projectdiscovery/gcache v0.0.0-20241015120333-12546c6e3f4c // indirect
-	github.com/projectdiscovery/goconfig v0.0.5 // indirect
+	github.com/projectdiscovery/goconfig v0.0.6 // indirect
 	github.com/projectdiscovery/gostruct v0.0.2 // indirect
 	github.com/projectdiscovery/govaluate v0.0.0-20261208164851-3660bd5ec956 // indirect
-	github.com/projectdiscovery/hmap v0.0.109 // indirect
+	github.com/projectdiscovery/hmap v0.0.110 // indirect
 	github.com/projectdiscovery/jarm-go v0.0.0-20260910160638-430e2bae86f6 // indirect
 	github.com/projectdiscovery/machineid v0.0.0-20250715113114-c77eb3567582 // indirect
 	github.com/projectdiscovery/mapcidr v1.1.97 // indirect
-	github.com/projectdiscovery/networkpolicy v0.1.63 // indirect
-	github.com/projectdiscovery/ratelimit v0.1.4 // indirect
+	github.com/projectdiscovery/networkpolicy v0.1.64 // indirect
+	github.com/projectdiscovery/ratelimit v0.1.5 // indirect
 	github.com/projectdiscovery/rawhttp v0.3.6 // indirect
-	github.com/projectdiscovery/retryablehttp-go v1.3.39 // indirect
+	github.com/projectdiscovery/retryablehttp-go v1.3.41 // indirect
 	github.com/projectdiscovery/rod v0.117.0 // indirect
-	github.com/projectdiscovery/tlsx v1.5.3 // indirect
+	github.com/projectdiscovery/tlsx v1.5.4 // indirect
 	github.com/projectdiscovery/useragent v0.0.110 // indirect
-	github.com/projectdiscovery/wappalyzergo v0.3.13 // indirect
+	github.com/projectdiscovery/wappalyzergo v0.3.15 // indirect
 	github.com/refraction-networking/utls v1.8.2 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/rs/xid v1.6.0 // indirect
@@ -152,7 +153,7 @@ require (
 	github.com/yuin/goldmark-emoji v1.0.3 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
 	github.com/zcalusic/sysinfo v1.0.2 // indirect
-	github.com/zmap/zcrypto v0.0.0-20261015050653-aa1de3126e87 // indirect
+	github.com/zmap/zcrypto v0.0.0-20261025225231-4cf7949d2321 // indirect
 	go.etcd.io/bbolt v1.4.3 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/otel v1.39.0 // indirect
@@ -162,13 +163,13 @@ require (
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	go.yaml.in/yaml/v4 v4.0.0-rc.2 // indirect
 	golang.org/x/arch v0.0.0-20210923205945-b76863e36670 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/exp v0.0.0-20260112195511-716be5621a96 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
-	golang.org/x/term v0.48.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/term v0.49.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
 	gopkg.in/ini.v1 v1.68.0 // indirect
 )
